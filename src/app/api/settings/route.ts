@@ -13,7 +13,7 @@ export async function GET() {
         heroTitle: "Documenting Love with Poetic Elegance & Unspoken Depth",
         heroSubtitle: "Fine Art Wedding Photographers",
         heroVideo: "",
-        logo: "/showcase/kopiko.png",
+        logo: "/showcase/kopiko.webp",
         instagramUrl: "https://www.instagram.com/kopiko_wedd/",
         whatsappNumber: "+919544636566",
         contactEmail: "",

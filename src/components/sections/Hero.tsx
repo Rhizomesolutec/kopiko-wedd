@@ -10,11 +10,11 @@ interface HeroProps {
 }
 
 const heroImages = [
-  "/showcase/North indian/YCM00354.jpg",
-  "/showcase/Pre-Wedding/ASD07384.jpg",
-  "/showcase/Traditional Wedd/KOPIKO WEDD.IN-117.jpg",
-  "/showcase/DSC03000.jpg",
-  "/showcase/DSC02586.jpg",
+  "/showcase/North indian/YCM00354.webp",
+  "/showcase/Pre-Wedding/ASD07384.webp",
+  "/showcase/Traditional Wedd/KOPIKO WEDD.IN-117.webp",
+  "/showcase/DSC03000.webp",
+  "/showcase/DSC02586.webp",
 ];
 
 export default function Hero({ onOpenBooking }: HeroProps) {

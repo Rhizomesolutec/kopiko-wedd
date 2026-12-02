@@ -4,6 +4,7 @@ import jwt from "jsonwebtoken";
 import { uploadToCloudinary } from "@/lib/cloudinary";
 import { writeFile, mkdir } from "fs/promises";
 import path from "path";
+import sharp from "sharp";
 
 /** Returns true only when real Cloudinary credentials are configured */
 function hasCloudinaryConfig(): boolean {
@@ -64,11 +65,26 @@ export async function POST(request: Request) {
     }
 
     // ── Local fallback: save to public/uploads/<folder>/ ──────────────────────
-    const ext = file.name.split(".").pop() || "pdf";
+    let finalBuffer = buffer;
+    let ext = file.name.split(".").pop() || "pdf";
+
+    if (resourceType === "image") {
+      try {
+        finalBuffer = await sharp(buffer)
+          .rotate()
+          .resize({ width: 1920, height: 1920, fit: "inside", withoutEnlargement: true })
+          .webp({ quality: 82 })
+          .toBuffer();
+        ext = "webp";
+      } catch (sharpErr) {
+        console.warn("Sharp image conversion failed, saving original buffer:", sharpErr);
+      }
+    }
+
     const safeName = `${Date.now()}-${Math.random().toString(36).slice(2)}.${ext}`;
     const uploadDir = path.join(process.cwd(), "public", "uploads", folder);
     await mkdir(uploadDir, { recursive: true });
-    await writeFile(path.join(uploadDir, safeName), buffer);
+    await writeFile(path.join(uploadDir, safeName), finalBuffer);
     const publicUrl = `/uploads/${folder}/${safeName}`;
 
     return NextResponse.json({

@@ -26,7 +26,7 @@ const servicesData: ServiceItem[] = [
     description: "Complete documentation of your wedding story, framing love as art by combining candid moments with editorial portraits.",
     icon: <Camera className="w-5 h-5 text-white" />,
     highlights: ["2 Principal Photographers", "High-Resolution Edited Digital Master", "35mm Analog Film Roll Highlights", "Online Private Client Gallery"],
-    image: "/showcase/hero.jpeg",
+    image: "/showcase/hero.webp",
   },
   {
     id: "s2",
@@ -35,7 +35,7 @@ const servicesData: ServiceItem[] = [
     description: "Heartwarming short films and feature-length cinema edit, mixed with custom sound engineering and aerial cinematography.",
     icon: <Film className="w-5 h-5 text-white" />,
     highlights: ["8K Anamorphic Cinema Cameras", "Licensed Soundtrack Scoring", "Speeches & Ceremony Audio Master", "Teaser Reel within 72 Hours"],
-    image: "/showcase/video.jpeg",
+    image: "/showcase/video.webp",
   },
   {
     id: "s3",
@@ -44,7 +44,7 @@ const servicesData: ServiceItem[] = [
     description: "Specialized in multi-day destination celebrations across Europe, Asia, Americas, and exotic luxury resorts.",
     icon: <Globe className="w-5 h-5 text-white" />,
     highlights: ["Welcome Dinner & Farewell Brunch", "All Travel & Accommodation Managed", "Location & Sunset Scouting", "Multilingual Crew"],
-    image: "/showcase/prewed.jpeg",
+    image: "/showcase/prewed.webp",
   },
   {
     id: "s4",
@@ -53,7 +53,7 @@ const servicesData: ServiceItem[] = [
     description: "Bespoke physical albums printed on museum-grade archival paper and bound in genuine Italian leather or fine linen.",
     icon: <BookOpen className="w-5 h-5 text-white" />,
     highlights: ["Italian Tuscan Nappa Leather", "Archival Matte Fine Art Paper", "Custom Foil Embossing", "Lifetime Craft Guarantee"],
-    image: "/showcase/album.jpeg",
+    image: "/showcase/album.webp",
   },
 ];
 

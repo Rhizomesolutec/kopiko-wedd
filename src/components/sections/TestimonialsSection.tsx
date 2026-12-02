@@ -32,7 +32,7 @@ const testimonialsData: Testimonial[] = [
     names: "Meera & Arun Patel",
     venue: "Villa del Balbianello, Italy",
     publication: "Featured in Vogue Weddings",
-    image: "/showcase/hero.jpeg",
+    image: "/showcase/hero.webp",
   },
   {
     id: "t2",
@@ -40,7 +40,7 @@ const testimonialsData: Testimonial[] = [
     names: "Eleanor & Arthur Sterling",
     venue: "Château de Chantilly, France",
     publication: "Featured in Harper's Bazaar Bride",
-    image: "/showcase/wed.jpeg",
+    image: "/showcase/wed.webp",
   },
   {
     id: "t3",
@@ -48,7 +48,7 @@ const testimonialsData: Testimonial[] = [
     names: "Sophia & James Montgomery",
     venue: "The Oberoi Udaivilas, Udaipur",
     publication: "Featured in Elle International",
-    image: "/showcase/album.jpeg",
+    image: "/showcase/album.webp",
   },
 ];
 
@@ -194,6 +194,8 @@ export default function TestimonialsSection() {
             src={current.image}
             alt={current.names}
             fill
+            sizes="100vw"
+            quality={60}
             className="object-cover filter grayscale blur-[3px]"
           />
         </motion.div>

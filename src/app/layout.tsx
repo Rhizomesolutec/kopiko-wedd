@@ -49,7 +49,7 @@ export const metadata: Metadata = {
     siteName: "Kopiko Luxury Wedding Photography",
     images: [
       {
-        url: "/showcase/hero.jpeg",
+        url: "/showcase/hero.webp",
         width: 1920,
         height: 1080,
         alt: "Kopiko Wedding Photography Showcase",
@@ -62,7 +62,7 @@ export const metadata: Metadata = {
     card: "summary_large_image",
     title: "KOPIKO | Luxury Wedding Photography",
     description: "Every love story deserves timeless memories.",
-    images: ["/showcase/hero.jpeg"],
+    images: ["/showcase/hero.webp"],
   },
   robots: {
     index: true,

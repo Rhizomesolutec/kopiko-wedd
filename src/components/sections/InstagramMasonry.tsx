@@ -36,7 +36,7 @@ export interface InstaGridItem {
 const instaItems: InstaGridItem[] = [
   {
     id: "ig1",
-    image: "/showcase/insta-post-1.jpg",
+    image: "/showcase/insta-post-1.webp",
     caption: "Timeless luxury wedding stories framed as high art.",
     likes: "341",
     views: "",
@@ -45,7 +45,7 @@ const instaItems: InstaGridItem[] = [
   },
   {
     id: "ig2",
-    image: "/showcase/insta-post-2.jpg",
+    image: "/showcase/insta-post-2.webp",
     caption: "Candid emotional depth captured on medium format optics.",
     likes: "874",
     views: "",
@@ -54,7 +54,7 @@ const instaItems: InstaGridItem[] = [
   },
   {
     id: "ig3",
-    image: "/showcase/insta-post-3.jpg",
+    image: "/showcase/insta-post-3.webp",
     caption: "Whispers of sacred vows and architectural beauty.",
     likes: "2,245",
     views: "",
@@ -63,7 +63,7 @@ const instaItems: InstaGridItem[] = [
   },
   {
     id: "ig4",
-    image: "/showcase/insta-post-4.jpg",
+    image: "/showcase/insta-post-4.webp",
     caption: "Sacred heritage, rich shadows, and romantic twilights.",
     likes: "3,259",
     views: "",
@@ -72,7 +72,7 @@ const instaItems: InstaGridItem[] = [
   },
   {
     id: "ig5",
-    image: "/showcase/insta-post-5.jpg",
+    image: "/showcase/insta-post-5.webp",
     caption: "Anticipating unscripted embraces and genuine smiles.",
     likes: "417",
     views: "",
@@ -81,7 +81,7 @@ const instaItems: InstaGridItem[] = [
   },
   {
     id: "ig6",
-    image: "/showcase/insta-post-6.jpg",
+    image: "/showcase/insta-post-6.webp",
     caption: "Cinematic grandeur and editorial fine-art framing.",
     likes: "529",
     views: "",
@@ -138,6 +138,8 @@ export default function InstagramMasonry() {
                   src={item.image}
                   alt={item.caption}
                   fill
+                  sizes="(max-width: 768px) 100vw, (max-width: 1200px) 50vw, 33vw"
+                  quality={80}
                   className="object-cover transition-transform duration-700 ease-out group-hover:scale-105"
                 />
                 <div className="absolute inset-0 bg-gradient-to-t from-[#2d2a24]/90 via-[#2d2a24]/30 to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-300 p-6 flex flex-col justify-end text-white">

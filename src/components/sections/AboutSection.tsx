@@ -38,9 +38,11 @@ export default function AboutSection() {
           >
             <div className="relative aspect-[3/4] w-full rounded-3xl overflow-hidden shadow-2xl bg-[#edeadf] border border-[#c7beab]/40">
               <Image
-                src="/showcase/prewed.jpeg"
+                src="/showcase/prewed.webp"
                 alt="Lead Photographer & Creative Director"
                 fill
+                sizes="(max-width: 1024px) 100vw, 42vw"
+                quality={80}
                 className="object-cover filter contrast-[1.03]"
               />
               <div className="absolute inset-0 bg-gradient-to-t from-[#2d2a24]/60 via-transparent to-transparent" />

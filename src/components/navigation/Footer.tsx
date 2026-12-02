@@ -56,16 +56,17 @@ export default function Footer({ onOpenBooking }: FooterProps) {
               {/* Rounded Logo Symbol */}
               <div className="relative w-9 h-9 sm:w-11 sm:h-11 md:w-12 md:h-12 rounded-full overflow-hidden border-2 border-amber-200/40 shadow-md shrink-0">
                 <Image
-                  src="/showcase/kopiko-logo.jpeg"
+                  src="/showcase/kopiko-logo.webp"
                   alt="KOPIKO Symbol"
                   fill
+                  sizes="48px"
                   className="object-cover"
                 />
               </div>
               {/* Horizontal Logo Wordmark & Tagline Group */}
               <div className="flex flex-col items-start gap-1">
                 <div className="relative w-28 sm:w-32 h-[26px] sm:h-[30px]">
-                  <Image src="/showcase/kopiko.png" alt="KOPIKO" fill className="object-contain" />
+                  <Image src="/showcase/kopiko.webp" alt="KOPIKO" fill sizes="128px" className="object-contain" />
                 </div>
                 <span className="text-[8px] sm:text-[9px] tracking-[0.25em] text-zinc-400 uppercase font-sans-clean font-light pl-1 -mt-0.5">
                   framing love as art.

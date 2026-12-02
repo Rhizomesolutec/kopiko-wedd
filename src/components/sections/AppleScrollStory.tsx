@@ -11,7 +11,7 @@ export default function AppleScrollStory() {
   const fallbackSlides = [
     {
       id: 0,
-      image: "/showcase/Traditional Wedd/DSC09570.jpg",
+      image: "/showcase/Traditional Wedd/DSC09570.webp",
       tag: "SACRED HERITAGE",
       title: "Traditional\nGrandeur",
       layoutClass: "items-start justify-start text-left",
@@ -20,7 +20,7 @@ export default function AppleScrollStory() {
     },
     {
       id: 1,
-      image: "/showcase/Pre-Wedding/ASD06285.jpg",
+      image: "/showcase/Pre-Wedding/ASD06285.webp",
       tag: "POETIC ROMANCE",
       title: "Framing Love\nAs Art",
       layoutClass: "items-start justify-end text-left",
@@ -29,7 +29,7 @@ export default function AppleScrollStory() {
     },
     {
       id: 2,
-      image: "/showcase/Pre-Wedding/AJI04083.jpg",
+      image: "/showcase/Pre-Wedding/AJI04083.webp",
       tag: "CINEMATIC ESSENCE",
       title: "Timeless\nPortraits",
       layoutClass: "items-end justify-start text-right",
@@ -47,7 +47,10 @@ export default function AppleScrollStory() {
         if (res.ok) {
           const data = await res.json();
           if (data && data.length > 0) {
-            setSlides(data);
+            setSlides(data.map((s: any) => ({
+              ...s,
+              image: s.image ? s.image.replace(/\.(jpg|jpeg|png)$/i, ".webp") : s.image
+            })));
           }
         }
       } catch (error) {
@@ -117,6 +120,8 @@ export default function AppleScrollStory() {
                   src={slide.image}
                   alt={slide.tag}
                   fill
+                  sizes="(max-width: 1200px) 100vw, 1200px"
+                  quality={80}
                   className={`object-cover filter brightness-[0.72] ${slide.positionClass}`}
                   priority={idx === 0}
                 />

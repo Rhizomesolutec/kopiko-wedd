@@ -47,9 +47,10 @@ export default function Header({ onOpenBooking }: HeaderProps) {
             {/* Rounded Logo Symbol */}
             <div className="relative w-10 h-10 md:w-11 md:h-11 rounded-full overflow-hidden border-2 border-amber-200/40 shadow-md transition-transform duration-500 group-hover:scale-105 shrink-0">
               <Image
-                src="/showcase/kopiko-logo.jpeg"
+                src="/showcase/kopiko-logo.webp"
                 alt="KOPIKO symbol"
                 fill
+                sizes="44px"
                 className="object-cover"
                 priority
               />
@@ -57,9 +58,10 @@ export default function Header({ onOpenBooking }: HeaderProps) {
             {/* Horizontal Logo Wordmark */}
             <div className="relative w-28 h-7 md:w-32 md:h-8 transition-transform duration-300">
               <Image
-                src="/showcase/kopiko.png"
+                src="/showcase/kopiko.webp"
                 alt="KOPIKO"
                 fill
+                sizes="128px"
                 className="object-contain"
                 priority
               />
